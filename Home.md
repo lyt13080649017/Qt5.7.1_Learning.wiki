@@ -13,7 +13,7 @@
 5. 完成以上4步后在Qt的左侧的文件系统中会有sortdialog.cpp/sortdialog.h/sortdialog.ui文件。打开.ui文件参照page24页添加相关元素。
 6. 界面设计完成后，不必按照page27介绍的那样创建sortdialog.h/sortdialog.cpp文件，如5所示，这些文件由Qt5.5.1自动创建在sort文件夹
 中了（这是Qt4和Qt5的区别）。
-7. 在sort文件夹中新建工程sortdialog.pro，将sortdialog.cpp/sortdialog.h/sortdialog.ui文件加入工程（），参照page27/28页修改sortdialog.cpp/sortdialog.h内容，注意窗体中具体的元素的引用要使用ui->secondaryGroupBox->hide(),要#include <QComboBox>,否则
+7. 在sort文件夹中新建工程sortdialog.pro，将sortdialog.cpp/sortdialog.h/sortdialog.ui文件加入工程（），参照page27/28页修改sortdialog.cpp/sortdialog.h内容，注意窗体中具体的元素的引用要使用ui->secondaryGroupBox->hide(),要#include "QComboBox.h",否则
 无法调用QComboBox类的方法如ui->secondaryGroupBox->hide()。
 8. 在sort的上一级文件夹下建立sort工程文件，新增加main.cpp文件进行测试
 
